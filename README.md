@@ -7,3 +7,5 @@ Writes product captions for a small shop in the shop's own voice, at three lengt
 Run `/shop-caption-writer` followed by your product facts and shop voice — or just say "Write a caption for this product".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
